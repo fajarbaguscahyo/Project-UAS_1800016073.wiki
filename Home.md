@@ -36,6 +36,5 @@ mengatur routing untuk semua halaman. Setiap aplikasi dijalankan maka sebenarnya
 ![hasilUAS](https://user-images.githubusercontent.com/62321614/88675517-36ac4780-d115-11ea-9ce8-3806fe4b9d0a.PNG)
 ![login component html](https://user-images.githubusercontent.com/62321614/88675521-3744de00-d115-11ea-8808-a9cd515d32e1.PNG)
 ![tambah data  ts](https://user-images.githubusercontent.com/62321614/88675528-37dd7480-d115-11ea-9e79-1c7b920706bc.PNG)
-![uas1](https://user-images.githubusercontent.com/62321614/88675530-38760b00-d115-11ea-97b0-5d2388036606.PNG)
-![uas2](https://user-images.githubusercontent.com/62321614/88675533-39a73800-d115-11ea-8256-0a0b4fff56a9.PNG)
+
 
