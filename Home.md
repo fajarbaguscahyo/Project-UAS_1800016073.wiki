@@ -34,6 +34,8 @@ berikut merupakan isi lengkap dari  file app.module.ts dan import modul-modul ma
 ![login component ts](https://user-images.githubusercontent.com/62321614/88677964-221d7e80-d118-11ea-98bb-1df166fafb78.PNG)
 ![login component ts1](https://user-images.githubusercontent.com/62321614/88677977-247fd880-d118-11ea-8aab-7014ad65d675.PNG)
 
+
+
 mengatur routing untuk semua halaman. Setiap aplikasi dijalankan maka sebenarnya secara default akan mengarah ke halaman app.component.ts. Oleh sebab itu, file HTML terkait yakni app.component.html akan menjadi kontainer utama aplikasi
 *Halaman akan diarahkan ke path login jika tidak ada path yang terdeteksi. Sementara itu, path login akan mengarah ke komponen LoginComponent. Sehingga secara default halaman yang terbuka adalah halaman login. Karena router ini dimasukkan dalam module AppModule maka itu artinya halaman login.component.html akan ditampilkan didalam yang berada didalam app.component.ts. 
 ![uas3](https://user-images.githubusercontent.com/62321614/88675475-2f853980-d115-11ea-81f8-2d43da3c0899.PNG)
@@ -45,9 +47,7 @@ mengatur routing untuk semua halaman. Setiap aplikasi dijalankan maka sebenarnya
 
 ![tambah data  ts](https://user-images.githubusercontent.com/62321614/88675528-37dd7480-d115-11ea-9e79-1c7b920706bc.PNG)
 
-![login component ts](https://user-images.githubusercontent.com/62321614/88677964-221d7e80-d118-11ea-98bb-1df166fafb78.PNG)
-![login component ts1](https://user-images.githubusercontent.com/62321614/88677977-247fd880-d118-11ea-8aab-7014ad65d675.PNG)
-![serve localhost](https://user-images.githubusercontent.com/62321614/88677980-25b10580-d118-11ea-9ef5-944bc2ab61b7.PNG)
+
 ![hasil2](https://user-images.githubusercontent.com/62321614/88675509-357b1a80-d115-11ea-981f-b9abb4d62f67.PNG)
 
 
